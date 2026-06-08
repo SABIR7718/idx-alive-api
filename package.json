@@ -1,0 +1,22 @@
+{
+  "name": "idx-api",
+  "version": "1.0.0",
+  "description": "VOIDSEC IDX Workspace API",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "idx",
+    "workspace",
+    "voidsec",
+    "sabir7718"
+  ],
+  "author": "SABIR7718",
+  "license": "MIT",
+  "dependencies": {
+    "@sabir7718/log": "latest",
+    "dotenv": "^17.2.1"
+  }
+}
