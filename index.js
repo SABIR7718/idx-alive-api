@@ -30,7 +30,7 @@ const fs = require('fs');
 const path = require('path');
 const { log } = require('@sabir7718/log');
 
-const S7_TARGET_FILE = path.join(__dirname, 'index.js');
+const S7_TARGET_FILE = path.join(__dirname, 'main.js');
 let S7_ActiveServerInstance = null;
 
 function S7HaTeSY_LoadServerModule() {
